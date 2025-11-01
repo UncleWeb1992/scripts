@@ -25,7 +25,7 @@ npm run generate slice user entities
 
 OR
 
-### Run generate slice entities
+### Run generate slice features
 
 ```bash
 npm run generate slice user features
